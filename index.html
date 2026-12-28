@@ -15,6 +15,8 @@ body {
   background: #07111f;
   color: #eaf1ff;
   font-family: Arial, sans-serif;
+  <link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
 }
 
 header {
@@ -355,6 +357,12 @@ function clearHistory() {
 
 showHistory();
 </script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("DWEB offline system activated"))
+      .catch(error => console.error("PWA error:", error));
 
 </body>
 </html>
