@@ -1,0 +1,21 @@
+
+{
+  "id": "/dweb-ai-chart-analyzer/",
+  "name": "DWEB AI Chart Analyzer",
+  "short_name": "DWEB Analyzer",
+  "description": "AI-powered forex and gold chart analysis platform.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
